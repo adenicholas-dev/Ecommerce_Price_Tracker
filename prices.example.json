@@ -1,0 +1,12 @@
+[
+  {
+    "product": "Example Product",
+    "price": 89.99,
+    "date": "2026-01-17 14:30"
+  },
+  {
+    "product": "Example Product",
+    "price": 94.99,
+    "date": "2026-01-16 10:15"
+  }
+]

@@ -1,0 +1,2 @@
+txt
+playwright==1.40.0
